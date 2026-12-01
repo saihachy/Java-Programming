@@ -1,0 +1,26 @@
+ import java.awt.BorderLayout;
+4 import javax.swing.JFrame;
+5 import javax.swing.JLabel;
+6
+7 public class Painter
+8 {
+Fig. 12.35 | Testing PaintPanel. (Part 1 of 2.)
+12.17 Key Event Handling 525
+9 public static void main(String[] args)
+10 {
+11 // create JFrame
+12 JFrame application = new JFrame("A simple paint program");
+13
+14
+PaintPanel paintPanel = new PaintPanel();
+15 application.add(paintPanel, BorderLayout.CENTER);
+16
+17 // create a label and place it in SOUTH of BorderLayout
+18 application.add(new JLabel("Drag the mouse to draw"),
+19 BorderLayout.SOUTH);
+20
+21 application.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+22 application.setSize(400, 200);
+23 application.setVisible(true);
+24 }
+25 } // end class Painter
